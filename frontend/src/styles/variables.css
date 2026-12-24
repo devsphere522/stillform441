@@ -1,0 +1,44 @@
+/* =============================================================
+ * DESIGN TOKENS
+ * A neutral, print-like system: warm paper, charcoal ink and a single
+ * darkroom "safelight" accent, so the photographs carry the colour.
+ * ============================================================= */
+
+:root {
+  /* Colour */
+  --paper: #f1ede6;
+  --paper-2: #e8e3da;
+  --ink: #151412;
+  --ink-2: #3a3731;
+  --muted: #6c675e;
+  --rule: rgba(21, 20, 18, 0.14);
+  --rule-strong: rgba(21, 20, 18, 0.82);
+  --accent: #b9441d;
+
+  --night: #12110f;
+  --night-2: #1b1a17;
+  --night-text: #ece7de;
+  --night-muted: #9b958a;
+  --night-rule: rgba(236, 231, 222, 0.14);
+
+  /* Type */
+  --font-serif: "Gambetta", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Switzer", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+
+  --step-0: 1rem;
+  --step-1: 1.1875rem;
+  --step-2: clamp(1.4rem, 1.15rem + 0.9vw, 1.9rem);
+  --step-3: clamp(1.8rem, 1.4rem + 1.6vw, 2.75rem);
+  --step-4: clamp(2.4rem, 1.6rem + 3vw, 4.5rem);
+  --step-5: clamp(3rem, 1.6rem + 5.4vw, 7rem);
+  --step-hero: clamp(3.6rem, 1.8rem + 7.2vw, 9.25rem);
+
+  /* Space & layout */
+  --gutter: clamp(1.25rem, 3vw, 2.5rem);
+  --container: 1400px;
+  --section: clamp(5.5rem, 11vw, 10rem);
+  --nav-h: 4.5rem;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+.vscode
+.env
+.env.local
+.DS_Store
+
+# Contact form submissions (personal data)
+backend/data
